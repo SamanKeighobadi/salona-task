@@ -1,0 +1,12 @@
+const Skeleton = () => {
+  return (
+    <div className="flex w-96 flex-col gap-4 mb-5">
+      <div className="skeleton h-50 w-full"></div>
+      <div className="skeleton h-4 w-28"></div>
+      <div className="skeleton h-4 w-full"></div>
+      <div className="skeleton h-4 w-full"></div>
+    </div>
+  );
+};
+
+export default Skeleton;
